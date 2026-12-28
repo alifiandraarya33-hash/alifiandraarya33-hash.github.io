@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.alifiandraarya33_hash.twa",
+    "sha256_cert_fingerprints": ["C9:45:98:11:9A:93:1B:04:5F:EE:D5:31:45:FC:45:7C:CD:4C:4B:0B:EE:6C:B7:93:82:47:A3:08:C7:AB:E9:4F"]
+  }
+}]
